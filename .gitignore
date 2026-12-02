@@ -44,3 +44,7 @@ capture-build.js
 
 # Stray test artifacts (created during dev tooling validation; safe to delete manually)
 src/
+# Local env files — never commit (removed 2026-12-02)
+.env
+.env.*
+!.env.example
